@@ -1,0 +1,695 @@
+[
+  {
+    "number": 1,
+    "arabic": "الرَّحْمَنُ",
+    "transliteration": "Ar-Rahman",
+    "meaning_en": "The Most Gracious",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/rahman.mp3"
+  },
+  {
+    "number": 2,
+    "arabic": "الرَّحِيمُ",
+    "transliteration": "Ar-Raheem",
+    "meaning_en": "The Most Merciful",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/rahim.mp3"
+  },
+  {
+    "number": 3,
+    "arabic": "المَلِكُ",
+    "transliteration": "Al-Malik",
+    "meaning_en": "The King",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/malik.mp3"
+  },
+  {
+    "number": 4,
+    "arabic": "القُدُّوسُ",
+    "transliteration": "Al-Quddus",
+    "meaning_en": "The Most Sacred",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/quddus.mp3"
+  },
+  {
+    "number": 5,
+    "arabic": "السَّلَامُ",
+    "transliteration": "As-Salam",
+    "meaning_en": "The Source of Peace",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/salam.mp3"
+  },
+  {
+    "number": 6,
+    "arabic": "المُؤْمِنُ",
+    "transliteration": "Al-Mu'min",
+    "meaning_en": "The Guardian of Faith",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mumin.mp3"
+  },
+  {
+    "number": 7,
+    "arabic": "المُهَيْمِنُ",
+    "transliteration": "Al-Muhaymin",
+    "meaning_en": "The Protector",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muhaimin.mp3"
+  },
+  {
+    "number": 8,
+    "arabic": "العَزِيزُ",
+    "transliteration": "Al-Aziz",
+    "meaning_en": "The Almighty",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/aziz.mp3"
+  },
+  {
+    "number": 9,
+    "arabic": "الجَبَّارُ",
+    "transliteration": "Al-Jabbar",
+    "meaning_en": "The Compeller",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/jabbar.mp3"
+  },
+  {
+    "number": 10,
+    "arabic": "المُتَكَبِّرُ",
+    "transliteration": "Al-Mutakabbir",
+    "meaning_en": "The Greatest",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mutakabbir.mp3"
+  },
+  {
+    "number": 11,
+    "arabic": "الخَالِقُ",
+    "transliteration": "Al-Khaliq",
+    "meaning_en": "The Creator",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/khaliq.mp3"
+  },
+  {
+    "number": 12,
+    "arabic": "البَارِئُ",
+    "transliteration": "Al-Bari'",
+    "meaning_en": "The Maker of Order",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/bari.mp3"
+  },
+  {
+    "number": 13,
+    "arabic": "المُصَوِّرُ",
+    "transliteration": "Al-Musawwir",
+    "meaning_en": "The Shaper of Beauty",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/musawwir.mp3"
+  },
+  {
+    "number": 14,
+    "arabic": "الغَفَّارُ",
+    "transliteration": "Al-Ghaffar",
+    "meaning_en": "The Forgiving",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/ghaffar.mp3"
+  },
+  {
+    "number": 15,
+    "arabic": "القَهَّارُ",
+    "transliteration": "Al-Qahhar",
+    "meaning_en": "The Subduer",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/qahhar.mp3"
+  },
+  {
+    "number": 16,
+    "arabic": "الوَهَّابُ",
+    "transliteration": "Al-Wahhab",
+    "meaning_en": "The Giver of All",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/wahhab.mp3"
+  },
+  {
+    "number": 17,
+    "arabic": "الرَّزَّاقُ",
+    "transliteration": "Ar-Razzaq",
+    "meaning_en": "The Sustainer",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/razzaq.mp3"
+  },
+  {
+    "number": 18,
+    "arabic": "الفَتَّاحُ",
+    "transliteration": "Al-Fattah",
+    "meaning_en": "The Opener",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/fattah.mp3"
+  },
+  {
+    "number": 19,
+    "arabic": "العَلِيمُ",
+    "transliteration": "Al-'Alim",
+    "meaning_en": "The All-Knowing",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/alim.mp3"
+  },
+  {
+    "number": 20,
+    "arabic": "القَابِضُ",
+    "transliteration": "Al-Qabid",
+    "meaning_en": "The Constrictor",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/qabid.mp3"
+  },
+  {
+    "number": 21,
+    "arabic": "البَاسِطُ",
+    "transliteration": "Al-Basit",
+    "meaning_en": "The Reliever",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/basit.mp3"
+  },
+  {
+    "number": 22,
+    "arabic": "الخَافِضُ",
+    "transliteration": "Al-Khafid",
+    "meaning_en": "The Abaser",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/khafid.mp3"
+  },
+  {
+    "number": 23,
+    "arabic": "الرَّافِعُ",
+    "transliteration": "Ar-Rafi'",
+    "meaning_en": "The Exalter",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/rafi.mp3"
+  },
+  {
+    "number": 24,
+    "arabic": "المُعِزُّ",
+    "transliteration": "Al-Mu'izz",
+    "meaning_en": "The Bestower of Honour",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muizz.mp3"
+  },
+  {
+    "number": 25,
+    "arabic": "المُذِلُّ",
+    "transliteration": "Al-Mudhill",
+    "meaning_en": "The Humiliator",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mudhill.mp3"
+  },
+  {
+    "number": 26,
+    "arabic": "السَّمِيعُ",
+    "transliteration": "As-Sami'",
+    "meaning_en": "The All-Hearing",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/sami.mp3"
+  },
+  {
+    "number": 27,
+    "arabic": "البَصِيرُ",
+    "transliteration": "Al-Basir",
+    "meaning_en": "The All-Seeing",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/basir.mp3"
+  },
+  {
+    "number": 28,
+    "arabic": "الحَكَمُ",
+    "transliteration": "Al-Hakam",
+    "meaning_en": "The Judge",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/hakam.mp3"
+  },
+  {
+    "number": 29,
+    "arabic": "العَدْلُ",
+    "transliteration": "Al-'Adl",
+    "meaning_en": "The Just",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/adl.mp3"
+  },
+  {
+    "number": 30,
+    "arabic": "اللَّطِيفُ",
+    "transliteration": "Al-Latif",
+    "meaning_en": "The Subtle One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/latif.mp3"
+  },
+  {
+    "number": 31,
+    "arabic": "الخَبِيرُ",
+    "transliteration": "Al-Khabir",
+    "meaning_en": "The All-Aware",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/khabir.mp3"
+  },
+  {
+    "number": 32,
+    "arabic": "الحَلِيمُ",
+    "transliteration": "Al-Halim",
+    "meaning_en": "The Forbearing",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/halim.mp3"
+  },
+  {
+    "number": 33,
+    "arabic": "العَظِيمُ",
+    "transliteration": "Al-'Azim",
+    "meaning_en": "The Magnificent",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/azim.mp3"
+  },
+  {
+    "number": 34,
+    "arabic": "الغَفُورُ",
+    "transliteration": "Al-Ghafur",
+    "meaning_en": "The Forgiving",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/ghafur.mp3"
+  },
+  {
+    "number": 35,
+    "arabic": "الشَّكُورُ",
+    "transliteration": "Ash-Shakur",
+    "meaning_en": "The Most Appreciative",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/shakur.mp3"
+  },
+  {
+    "number": 36,
+    "arabic": "العَلِيُّ",
+    "transliteration": "Al-'Ali",
+    "meaning_en": "The Most High",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/ali.mp3"
+  },
+  {
+    "number": 37,
+    "arabic": "الكَبِيرُ",
+    "transliteration": "Al-Kabir",
+    "meaning_en": "The Greatest",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/kabir.mp3"
+  },
+  {
+    "number": 38,
+    "arabic": "الحَفِيظُ",
+    "transliteration": "Al-Hafiz",
+    "meaning_en": "The Preserver",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/hafiz.mp3"
+  },
+  {
+    "number": 39,
+    "arabic": "المُقِيتُ",
+    "transliteration": "Al-Muqit",
+    "meaning_en": "The Nourisher",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muqit.mp3"
+  },
+  {
+    "number": 40,
+    "arabic": "الحَسِيبُ",
+    "transliteration": "Al-Hasib",
+    "meaning_en": "The Accountant",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/hasib.mp3"
+  },
+  {
+    "number": 41,
+    "arabic": "الجَلِيلُ",
+    "transliteration": "Al-Jalil",
+    "meaning_en": "The Majestic",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/jalil.mp3"
+  },
+  {
+    "number": 42,
+    "arabic": "الكَرِيمُ",
+    "transliteration": "Al-Karim",
+    "meaning_en": "The Generous",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/karim.mp3"
+  },
+  {
+    "number": 43,
+    "arabic": "الرَّقِيبُ",
+    "transliteration": "Ar-Raqib",
+    "meaning_en": "The Watchful One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/raqib.mp3"
+  },
+  {
+    "number": 44,
+    "arabic": "المُجِيبُ",
+    "transliteration": "Al-Mujib",
+    "meaning_en": "The Responsive",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mujib.mp3"
+  },
+  {
+    "number": 45,
+    "arabic": "الوَاسِعُ",
+    "transliteration": "Al-Wasi'",
+    "meaning_en": "The All-Comprehending",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/wasi.mp3"
+  },
+  {
+    "number": 46,
+    "arabic": "الحَكِيمُ",
+    "transliteration": "Al-Hakim",
+    "meaning_en": "The Wise",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/hakim.mp3"
+  },
+  {
+    "number": 47,
+    "arabic": "الوَدُودُ",
+    "transliteration": "Al-Wadud",
+    "meaning_en": "The Most Loving",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/wadud.mp3"
+  },
+  {
+    "number": 48,
+    "arabic": "المَجِيدُ",
+    "transliteration": "Al-Majid",
+    "meaning_en": "The Majestic One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/majeed.mp3"
+  },
+  {
+    "number": 49,
+    "arabic": "البَاعِثُ",
+    "transliteration": "Al-Ba'ith",
+    "meaning_en": "The Resurrector",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/baith.mp3"
+  },
+  {
+    "number": 50,
+    "arabic": "الشَّهِيدُ",
+    "transliteration": "Ash-Shahid",
+    "meaning_en": "The All-Witnessing",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/shahid.mp3"
+  },
+  {
+    "number": 51,
+    "arabic": "الحَقُّ",
+    "transliteration": "Al-Haqq",
+    "meaning_en": "The Absolute Truth",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/haqq.mp3"
+  },
+  {
+    "number": 52,
+    "arabic": "الوَكِيلُ",
+    "transliteration": "Al-Wakil",
+    "meaning_en": "The Trustee",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/wakil.mp3"
+  },
+  {
+    "number": 53,
+    "arabic": "القَوِيُّ",
+    "transliteration": "Al-Qawi",
+    "meaning_en": "The Most Strong",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/qawi.mp3"
+  },
+  {
+    "number": 54,
+    "arabic": "المَتِينُ",
+    "transliteration": "Al-Matin",
+    "meaning_en": "The Firm One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/matin.mp3"
+  },
+  {
+    "number": 55,
+    "arabic": "الوَلِيُّ",
+    "transliteration": "Al-Wali",
+    "meaning_en": "The Protecting Friend",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/wali.mp3"
+  },
+  {
+    "number": 56,
+    "arabic": "الحَمِيدُ",
+    "transliteration": "Al-Hamid",
+    "meaning_en": "The Praiseworthy",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/hamid.mp3"
+  },
+  {
+    "number": 57,
+    "arabic": "المُحْصِي",
+    "transliteration": "Al-Muhsi",
+    "meaning_en": "The Appraiser",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muhsi.mp3"
+  },
+  {
+    "number": 58,
+    "arabic": "المُبْدِئُ",
+    "transliteration": "Al-Mubdi'",
+    "meaning_en": "The Originator",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mubdi.mp3"
+  },
+  {
+    "number": 59,
+    "arabic": "المُعِيدُ",
+    "transliteration": "Al-Mu'id",
+    "meaning_en": "The Restorer",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muid.mp3"
+  },
+  {
+    "number": 60,
+    "arabic": "المُحْيِي",
+    "transliteration": "Al-Muhyi",
+    "meaning_en": "The Giver of Life",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muhyi.mp3"
+  },
+  {
+    "number": 61,
+    "arabic": "المُمِيتُ",
+    "transliteration": "Al-Mumit",
+    "meaning_en": "The Taker of Life",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mumit.mp3"
+  },
+  {
+    "number": 62,
+    "arabic": "الحَيُّ",
+    "transliteration": "Al-Hayy",
+    "meaning_en": "The Ever Living",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/hayy.mp3"
+  },
+  {
+    "number": 63,
+    "arabic": "القَيُّومُ",
+    "transliteration": "Al-Qayyum",
+    "meaning_en": "The Self-Existing One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/qayyum.mp3"
+  },
+  {
+    "number": 64,
+    "arabic": "الوَاجِدُ",
+    "transliteration": "Al-Wajid",
+    "meaning_en": "The Finder",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/wajid.mp3"
+  },
+  {
+    "number": 65,
+    "arabic": "المَاجِدُ",
+    "transliteration": "Al-Majid",
+    "meaning_en": "The Glorious",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/majid.mp3"
+  },
+  {
+    "number": 66,
+    "arabic": "الوَاحِدُ",
+    "transliteration": "Al-Wahid",
+    "meaning_en": "The One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/wahid.mp3"
+  },
+  {
+    "number": 67,
+    "arabic": "الصَّمَدُ",
+    "transliteration": "As-Samad",
+    "meaning_en": "The Eternal Refuge",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/samad.mp3"
+  },
+  {
+    "number": 68,
+    "arabic": "القَادِرُ",
+    "transliteration": "Al-Qadir",
+    "meaning_en": "The All-Powerful",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/qadir.mp3"
+  },
+  {
+    "number": 69,
+    "arabic": "المُقْتَدِرُ",
+    "transliteration": "Al-Muqtadir",
+    "meaning_en": "The Creator of Power",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muqtadir.mp3"
+  },
+  {
+    "number": 70,
+    "arabic": "المُقَدِّمُ",
+    "transliteration": "Al-Muqaddim",
+    "meaning_en": "The Expediter",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muqaddim.mp3"
+  },
+  {
+    "number": 71,
+    "arabic": "المُؤَخِّرُ",
+    "transliteration": "Al-Mu'akhkhir",
+    "meaning_en": "The Delayer",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muakhkhir.mp3"
+  },
+  {
+    "number": 72,
+    "arabic": "الأَوَّلُ",
+    "transliteration": "Al-Awwal",
+    "meaning_en": "The First",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/awwal.mp3"
+  },
+  {
+    "number": 73,
+    "arabic": "الآخِرُ",
+    "transliteration": "Al-Akhir",
+    "meaning_en": "The Last",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/akhir.mp3"
+  },
+  {
+    "number": 74,
+    "arabic": "الظَّاهِرُ",
+    "transliteration": "Az-Zahir",
+    "meaning_en": "The Manifest One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/zahir.mp3"
+  },
+  {
+    "number": 75,
+    "arabic": "البَاطِنُ",
+    "transliteration": "Al-Batin",
+    "meaning_en": "The Hidden One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/batin.mp3"
+  },
+  {
+    "number": 76,
+    "arabic": "الوَالِي",
+    "transliteration": "Al-Wali",
+    "meaning_en": "The Governor",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/waliy.mp3"
+  },
+  {
+    "number": 77,
+    "arabic": "المُتَعَالِي",
+    "transliteration": "Al-Muta'ali",
+    "meaning_en": "The Most Exalted",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muta_ali.mp3"
+  },
+  {
+    "number": 78,
+    "arabic": "البَرُّ",
+    "transliteration": "Al-Barr",
+    "meaning_en": "The Source of Goodness",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/barr.mp3"
+  },
+  {
+    "number": 79,
+    "arabic": "التَّوَّابُ",
+    "transliteration": "At-Tawwab",
+    "meaning_en": "The Acceptor of Repentance",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/tawwab.mp3"
+  },
+  {
+    "number": 80,
+    "arabic": "المُنْتَقِمُ",
+    "transliteration": "Al-Muntaqim",
+    "meaning_en": "The Avenger",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muntaqim.mp3"
+  },
+  {
+    "number": 81,
+    "arabic": "العَفُوُّ",
+    "transliteration": "Al-'Afuw",
+    "meaning_en": "The Pardoner",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/afuw.mp3"
+  },
+  {
+    "number": 82,
+    "arabic": "الرَّؤُوفُ",
+    "transliteration": "Ar-Ra'uf",
+    "meaning_en": "The Most Kind",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/rauf.mp3"
+  },
+  {
+    "number": 83,
+    "arabic": "مَالِكُ المُلْكِ",
+    "transliteration": "Malik al-Mulk",
+    "meaning_en": "Owner of Sovereignty",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/malik_ul_mulk.mp3"
+  },
+  {
+    "number": 84,
+    "arabic": "ذُو الجَلَالِ وَالإِكْرَامِ",
+    "transliteration": "Dhul-Jalali wal-Ikram",
+    "meaning_en": "Lord of Majesty and Bounty",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/dhu_l_jalali_wal_ikram.mp3"
+  },
+  {
+    "number": 85,
+    "arabic": "المُقْسِطُ",
+    "transliteration": "Al-Muqsit",
+    "meaning_en": "The Equitable One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/muqsit.mp3"
+  },
+  {
+    "number": 86,
+    "arabic": "الجَامِعُ",
+    "transliteration": "Al-Jami'",
+    "meaning_en": "The Gatherer",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/jami.mp3"
+  },
+  {
+    "number": 87,
+    "arabic": "الغَنِيُّ",
+    "transliteration": "Al-Ghani",
+    "meaning_en": "The Self-Sufficient",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/ghaniy.mp3"
+  },
+  {
+    "number": 88,
+    "arabic": "المُغْنِي",
+    "transliteration": "Al-Mughni",
+    "meaning_en": "The Enricher",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mughni.mp3"
+  },
+  {
+    "number": 89,
+    "arabic": "المَانِعُ",
+    "transliteration": "Al-Mani'",
+    "meaning_en": "The Preventer of Harm",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/mani.mp3"
+  },
+  {
+    "number": 90,
+    "arabic": "الضَّارُّ",
+    "transliteration": "Ad-Darr",
+    "meaning_en": "The Creator of Harm",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/darr.mp3"
+  },
+  {
+    "number": 91,
+    "arabic": "النَّافِعُ",
+    "transliteration": "An-Nafi'",
+    "meaning_en": "The Creator of Good",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/nafi.mp3"
+  },
+  {
+    "number": 92,
+    "arabic": "النُّورُ",
+    "transliteration": "An-Nur",
+    "meaning_en": "The Light",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/nur.mp3"
+  },
+  {
+    "number": 93,
+    "arabic": "الهَادِي",
+    "transliteration": "Al-Hadi",
+    "meaning_en": "The Guide",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/hadi.mp3"
+  },
+  {
+    "number": 94,
+    "arabic": "البَدِيعُ",
+    "transliteration": "Al-Badi'",
+    "meaning_en": "The Originator",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/badi.mp3"
+  },
+  {
+    "number": 95,
+    "arabic": "البَاقِي",
+    "transliteration": "Al-Baqi",
+    "meaning_en": "The Everlasting One",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/baqi.mp3"
+  },
+  {
+    "number": 96,
+    "arabic": "الوَارِثُ",
+    "transliteration": "Al-Warith",
+    "meaning_en": "The Inheritor of All",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/warith.mp3"
+  },
+  {
+    "number": 97,
+    "arabic": "الرَّشِيدُ",
+    "transliteration": "Ar-Rashid",
+    "meaning_en": "The Righteous Teacher",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/rashid.mp3"
+  },
+  {
+    "number": 98,
+    "arabic": "الصَّبُورُ",
+    "transliteration": "As-Sabur",
+    "meaning_en": "The Most Patient",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/sabur.mp3"
+  },
+  {
+    "number": 99,
+    "arabic": "اللَّهُ",
+    "transliteration": "Allah",
+    "meaning_en": "The God",
+    "audioUrl": "https://raw.githubusercontent.com/MohammedAbidNafi/99-Names-of-Allah/master/app/src/main/res/raw/allah.ogg"
+  }
+]

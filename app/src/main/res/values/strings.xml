@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">نور القرآن</string>
+    <string name="app_title_en">Noor Al-Qur\'an</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_quran">القرآن الكريم</string>
+    <string name="nav_prayer">مواقيت الصلاة</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_hadith">الحديث</string>
+    <string name="nav_names">أسماء الله</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_calendar">التقويم</string>
+</resources>

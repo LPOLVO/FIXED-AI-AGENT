@@ -1,0 +1,6 @@
+{
+  "name": "نور القرآن | Noor Al-Qur'an",
+  "description": "تطبيق إسلامي متكامل للقرآن الكريم كاملاً، الأذكار، أسماء الله الحسنى، مواقيت الصلاة، اتجاه القبلة، والحديث الشريف",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
